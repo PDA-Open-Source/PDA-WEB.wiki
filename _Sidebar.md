@@ -1,6 +1,6 @@
 **wiki**
 
-* [Home](https://github.com/Socion-Open-Source/PDA-WEB/wiki)
+* [Home](https://github.com/Socion-Open-Source/PDA-WEB/blob/master/apps/program/static/images/git_logo.png)
 
 **Architecture**
 
