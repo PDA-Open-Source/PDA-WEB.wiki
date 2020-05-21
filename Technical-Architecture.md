@@ -1,5 +1,5 @@
-Architecture Diagram Image
 
+![Architecture Diagram Image](https://github.com/Socion-Open-Source/PDA-WEB/blob/master/apps/program/static/images/Archietecture_diagram.png)
 **API Gateway** : An API Gateway is a middleware layer that sits between API-based applications and computing clients in order to orchestrate common functionality and scalable, distributed architectures.
 
 We have used kong as an api gateway for routing to the necessary  services based on the http url.
@@ -24,6 +24,3 @@ We have used kong as an api gateway for routing to the necessary  services based
 
 
 **Other Services** : We have used AWS s3 for file storage like user profile pictures and attestations vimeo service for embedding the video player into the application and AWS SNS for sending notification to the user like sending sms, email and push notifications to user.
-
-
-Postgres Schema Design Image
