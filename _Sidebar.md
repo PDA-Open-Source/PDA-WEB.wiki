@@ -6,9 +6,6 @@
 
 * [Technical Architecture](https://github.com/Socion-Open-Source/PDA-WEB/wiki/Technical-Architecture)
 
-**Getting Started**
-
-* [List of Functionality](https://github.com/Socion-Open-Source/PDA-WEB/wiki/List-of-Functionality)
 
 **Configuration**
 
