@@ -23,4 +23,4 @@ We have used kong as an api gateway for routing to the necessary  services based
 **Observability**: used ELK stack for search, process and visualize the data , prometheus for monitoring the application and visualizing the application and graphana one more monitoring and visualisation tool for the observability
 
 
-**Other Services** : We have used AWS s3 for file storage like user profile pictures and attestations vimeo service for embedding the video player into the application and AWS SNS for sending notification to the user like sending sms, email and push notifications to user.
+**Other Services** : We have used AWS s3 for file storage like user profile pictures and attestations Vimeo service for embedding the video player into the application and AWS SNS for sending notification to the user like via sms.
