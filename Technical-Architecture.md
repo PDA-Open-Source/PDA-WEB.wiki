@@ -9,7 +9,7 @@ We have used kong as an api gateway for routing to the necessary  services based
 
 **OpenSABER** : An open source software to rapidly build and deploy secure electronic registries with open APIs for authorized publishing and consented access.For our use case stored entity and attestation related record in OpenSABER using Neo4j as database.
 
-**IAM**: Identity and access management) is one of the microservice that ensures user authentication, User profile management and uses Keycloak to do authentication and same service is used to push user data to OPENSABER. 
+**IAM**: Identity and access management is one of the microservice that ensures user authentication, User profile management and uses Keycloak to do authentication and same service is used to push user data to OPENSABER. 
 
 
 **Entity**: Microservice that ensures the management of Entity, Program, Topic & Attestation and even used manage Entity Roles, Telemetry, Program Roles & Program Admins, Entity service uses Postgres DB to store data.
