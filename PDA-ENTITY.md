@@ -7,7 +7,7 @@ A step by step process to get a development environment up and running.
 
 Get the application from the git repository.
 ``` 
-git clone https://github.com/Socion-PDA/PDA-ENTITY.git
+git clone https://github.com/PDA-Open-Source/PDA-ENTITY.git
 cd PDA-ENTITY
 ``` 
 ## Configuration
@@ -19,10 +19,10 @@ hibernate.dialect=org.hibernate.dialect.MySQLDialect
 #aws s3 Configuration
 aws-accesskey=
 aws-secretkey=
-aws-s3-bucket-name=socion-prod
-aws-s3-url=https://socion-prod.s3.amazonaws.com/
-aws-region=ap-south-1
-aws-qrcode=https://pda.socion.io/attestation/
+aws-s3-bucket-name=
+aws-s3-url=
+aws-region=
+aws-qrcode=Replace with attestation endpoint ex:http:/localhost:8080/attestation
 
 #Encryption Values 
 salt-value=
