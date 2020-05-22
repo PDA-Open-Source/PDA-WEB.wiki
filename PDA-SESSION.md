@@ -16,9 +16,9 @@ Copy the below list of configuration and add it to application.properties file, 
 server.port = 9091
  
 #neo4j Configuration Same registry Configuration
-server.nginx.name=https://pda.socion.io
+server.nginx.name=http://domainname
 spring.data.neo4j.username=neo4j
-spring.data.neo4j.password=password
+spring.data.neo4j.password=neo4j_password
 spring.data.neo4j.port=7687
 spring.data.neo4j.uri=bolt://localhost:7687 #neo4j url
  
