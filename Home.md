@@ -13,6 +13,24 @@ PDA suite of applications consist of:
 * PDA Trainer Application (mobile app)
 * PDA Program Administration Portal (web app) 
 
+PDA Participant application enables individual participants to
+
+* use the app and digitally record their participation by scanning QR codes generated when sessions are set up by trainers using the Trainer Application.
+* track their participation, receive attestation for sessions attended, and access content associated with each session through digital links embedded in the attestation. Participants can also view/ download content shared during each session.
+* Share their attestations and content with others in ways that makes it easy for the receiving party to view the attestations and related content.
+
+PDA Trainer application enables Trainers (authorized by participating programs) to
+
+* access topics in the Program Administration Portal and set up sessions
+* access their Trainer attestations, for the sessions conducted by them and access content associated with each session through digital links embedded in the attestation.
+* Share their attestations and content with others in ways that makes it easy for the receiving party to view the attestations and related content.
+
+PDA Program Administration Portal enables authorized entity/program staff to
+
+* create and manage the entity and program level information
+* register and manage program related topics and content used in training sessions
+* assign and manage different roles/privileges required for administering program related tasks like creating trainig topics and associated content, setup training sessions etc.
+* access aggregated data that helps in analyzing interactions and generate insights related to participation by session, topic, time, location etc.
 
 
 
@@ -20,10 +38,7 @@ PDA suite of applications consist of:
 
 
 
-## Why did we build PDA?
 
-To fulfill the current demand in social change leaders, practitioners, and activists at the population scale by filling the complementary gaps that the system is facing in delivering change. To focus on building effective service delivery such as training on the front by providing sustained guided mentoring. 
-Especially to address the challenges like tracking participation in sessions, inadequate liquidity of knowledge and data across programs, and underemployed participants by designing such a solution while digitally remaining the way we build capacity at scale. 
 
 
 
