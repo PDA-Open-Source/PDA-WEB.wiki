@@ -2,8 +2,16 @@
 ## Background
 Capacity building is an essential component in most societal development initiatives. While target personas might differ across sectors, it is often about developing and strengthening human capital within the communities we serve, so that they can learn, lead, and leverage resources to resolve complex and dynamic local challenges.
 
+If we aspire to collectively enable societal development at (population) scale, we need to transform the way we build and sustain the capacity and efficacy of such local (First Mile) actors to effect and deliver change. While there is growing consensus around the need for participatory models, the focus has been on service delivery – training being the most common, and an increasing focus on the need for sustained guided mentoring to help elevate the self-efficacy of first-mile actors to apply what they have learned in training, to effect change.
+
 ## What is PDA?
-PDA - Is an effective user friendly application that helps clients to efficiently track their organization's capacity building activities by providing adequate monitoring systems across programs & geographies at scale and digitally verifiable attestations for the same that may be used to solve pressing societal challenges. Also, ease the training process for their resources by automating the session storage  & review process with an effective way of tracking reports and attendance. 
+Participatory Digital Attestation (PDA) application has been imagined, conceptualized and designed by Socion to democratize the ability of individuals and agencies to attest skill building and other activities performed in the field, in a digitally verifiable manner, and generate attestations for the individuals for their ownership and consumption. These digitally verifiable attestations can help individual participants track and assert their qualifications in their pursuit of better (livelihood) opportunities. PDA platform can be used by individuals and any large agencies/missions/programs that are involved in solving large-scale societal challenges.
+
+PDA suite of applications consist of:
+
+* PDA Participant Application (mobile app)
+* PDA Trainer Application (mobile app)
+* PDA Program Administration Portal (web app) 
 
 
 
