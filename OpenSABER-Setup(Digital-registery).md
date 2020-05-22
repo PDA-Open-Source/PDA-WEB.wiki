@@ -4,8 +4,8 @@
 
 ## Building the library
 ```
-git clone https://github.com/Socion-PDA/PDA-REGISTRY.git
-cd PDA-REGISTRY
+git clone https://github.com/project-sunbird/open-saber.git
+cd open-saber
 sh configure-dependencies.sh
 ```
 ## Build and Install
