@@ -4,7 +4,7 @@
 
 **Architecture**
 
-* [Technical Architecture](https://github.com/PDA-Open-Source/PDA-IAM/wiki/Technical-Architecture)
+* [Technical Architecture](https://github.com/PDA-Open-Source/PDA-WEB/wiki/Technical-Architecture)
 
 
 **Configuration**
