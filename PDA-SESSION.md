@@ -7,7 +7,7 @@ A step by step process to get a development environment up and running.
 
 Get the application from the git repository.
 ``` 
-git clone https://github.com/Socion-PDA/PDA-SESSION.git
+git clone https://github.com/PDA-Open-Source/PDA-SESSION.git
 cd PDA-SESSION
 ``` 
 ## Configuration
