@@ -7,7 +7,7 @@
 ## Installation
 A step by step process to set up PDA- WebApp, Get the application from the git repository.
 ```
-git clone https://github.com/Socion-PDA/PDA-WEB.git
+git clone https://github.com/PDA-Open-Source/PDA-WEB.git
 ``` 
 Create a virtual environment using virtualenv and activate the environment.
 ``` 	
