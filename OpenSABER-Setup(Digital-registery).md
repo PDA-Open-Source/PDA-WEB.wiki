@@ -4,7 +4,7 @@
 
 ## Building the library
 ```
-git clone https://github.com/project-sunbird/open-saber.git
+git clone https://github.com/PDA-Open-Source/PDA-REGISTRY.git
 cd open-saber
 sh configure-dependencies.sh
 ```
