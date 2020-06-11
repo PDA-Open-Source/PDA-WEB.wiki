@@ -34,7 +34,7 @@ iteration-count=1000
 #Database Configuration
 spring.jpa.database=POSTGRESQL
 spring.datasource.platform=postgres
-spring.datasource.url=jdbc:postgresql://loalchost:5432/acdc_entity
+spring.datasource.url=jdbc:postgresql://localhost:5432/acdc_entity
 spring.datasource.username=
 spring.datasource.password=
 spring.jpa.show-sql=true
