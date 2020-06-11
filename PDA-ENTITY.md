@@ -75,7 +75,7 @@ docker compose up -d
 ``` 
 ### Using jar file
 ``` 
-gradle clean build
+gradle clean build -x test
 java -jar build/libs/<name of  the  jar file> 
 ``` 
 Now we can check the application on the localhost and the port 9092 defined in application.properties file can even access Swagger API document
