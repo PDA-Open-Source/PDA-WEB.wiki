@@ -3,10 +3,16 @@
 * Git
 * Docker
 * Docker-compose
+* Maven 3.1.1
+* Keycloak - 4.7.0(Supported by our services)
 
 Keycloak is an Open Source Identity and Access Management for modern Applications and Services. For more information about Keycloak visit the [Keycloak homepage](http://keycloak.org) and [Keycloak blog](http://blog.keycloak.org).
 
 Keycloak Supports PostgreSQL, MySQL, Oracle, mssql and mariadb, Below is an example to setup the keycloak with PostgreSQL.
+
+Note:  Use Keycloak - 4.7.0 to be supported by our services, Any recent version can run into some issues in our services.
+
+
 
 ## Running Keycloak Server
 Create keycloak-postgres.yml file and copy paste the below code in the to yaml file.
