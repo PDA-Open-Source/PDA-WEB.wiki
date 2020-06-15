@@ -14,7 +14,7 @@ cd PDA-IAM
 
 ```
 ## Configuration
-Copy the below list of configuration and add it to application.properties file, insert the values with proper configuration details.
+Copy the below list of configuration and add it to application.properties file inside src/main/resources folder, insert the values with proper configuration details.
 ```
 #Keycloak Configuration
 keycloak.principal-attribute=preferred_username
@@ -108,6 +108,8 @@ AppVersionAndroidParticipantReco=1.7.0
 AppVesionAndroidTrainerReco=1.8.0
 
 ```
+
+**Note:** Make sure to create profile-card and profile-picture folder in s3 bucket.
 ## Starting Service
 
 After adding the necessary configuration now let us run the service.
