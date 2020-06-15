@@ -54,14 +54,23 @@ Open the emulator and run the project from the android studio.
 2. Invoke ```react-native run-ios``` command.
 
 ## Android - Generate Signed APK
+Update the gradle.properties in the android folder
+```
+MYAPP_RELEASE_STORE_FILE= 
+MYAPP_RELEASE_KEY_ALIAS= 
+MYAPP_RELEASE_STORE_PASSWORD= 
+MYAPP_RELEASE_KEY_PASSWORD=
+
+```
+Refer the link for more information to create keys [link1](https://coderwall.com/p/r09hoq/android-generate-release-debug-keystores) [link2](https://developer.android.com/studio/publish/app-signing#generate-key)
 
 ## Participant
 
-Invoke ```yarn apk-participant``` command
+Invoke ```yarn android:participant:release``` command
 
 ## Trainer
 
-Invoke ```yarn apk-trainer``` command
+Invoke ```yarn android:trainer:release``` command
 
 ## IOS - build
 
