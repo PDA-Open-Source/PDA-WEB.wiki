@@ -1,7 +1,7 @@
 ## Prerequisites
 * Java - 8+
 * Git
-* Gradle
+* Gradle-5.1.1 (or newer)
 ## Installation
 A step by step process to get a development environment up and running.
 
