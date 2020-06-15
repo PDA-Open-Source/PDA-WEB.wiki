@@ -1,29 +1,40 @@
 ## Prerequisites
 * React Native
 * Git
-* Yarn
+* Yarn 
 * react-native-cli
-* Gradle
+* Gradle-5.1.1 (or newer)
 
 ## Installation
 
 A step by step process to set up PDA-MOBILE, Get the application from the git repository.
 ```
-https://github.com/Socion-PDA/PDA-MOBILE.git
+git clone https://github.com/Socion-PDA/PDA-MOBILE.git
+cd PDA-MOBILE
 ``` 
 Install all the packages required to run the application using yarn.
 ``` 	
 yarn install-all
 ``` 
+## Initial Setup
+Modify PDA-MOBILE-master/src/util/AesUtil.js to update encryption values
+```
+let iv="F27D5C9927726BCEFE7510B1BDD3D137" //In case to change the value refer PDA-WEB wiki
+let salt="3FF2EC019C627B945225DEBAD71A01B6985FE84C95A70EB132882F88C0A59A55" //In case to change the value refer PDA-WEB wiki
+let passPhrase="the quick brown fox jumps over the lazy dog" //In case to change the value refer PDA-WEB wiki
+To run the package server using yarn
+```
+
 To run the package server using yarn
 ```
 yarn start
 ```
 ## Configuration
-
-Routing related configuration and service configuration are initialized in ``src/utils/httpClient/Url.js``
+Routing related configuration and Base URL configuration is initialized in ``src/utils/httpClient/Url.js``
 
 ## Run on Android 
+Open the emulator and run the project from the android studio.
+
 
 #### Participant
 
