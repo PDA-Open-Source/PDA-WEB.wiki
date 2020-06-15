@@ -5,6 +5,8 @@
 * virtualenv
 * PostgreSQL
 ## Installation
+Note: Before installing the PDA-WEB application, we need to make PDA-IAM, PDA-ENTITY, PDA-IAM services up and run which would create the necessary Databases required for PDA-WEB.
+ 
 A step by step process to set up PDA- WebApp, Get the application from the git repository.
 ```
 git clone https://github.com/PDA-Open-Source/PDA-WEB.git
