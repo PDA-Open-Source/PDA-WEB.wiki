@@ -20,7 +20,8 @@ We have used kong as an api gateway for routing to the necessary  services based
 
 **Analytics**: We have used Cleaver tap and Apache superset to run analytics on user telemetry data.
 
-**Observability**: used ELK stack for search, process and visualize the data , prometheus for monitoring the application and visualizing the application and graphana one more monitoring and visualisation tool for the observability
+**Observability**: used ELK stack for search, process and visualize the data , prometheus for monitoring the application and visualizing the application and graphana one more monitoring and visualization tool for the observability
 
 
-**Other Services** : We have used AWS s3 for file storage like user profile pictures and attestations Vimeo service for embedding the video player into the application and AWS SNS for sending notification to the user like via sms.
+**Other Services** : We have used AWS s3 for file storage like user profile pictures and attestations Vimeo service for embedding the video player into the application and AWS SNS for sending a notification refer 
+ the [link](https://github.com/PDA-Open-Source/PDA-WEB/blob/master/apps/program/static/AWS%20SNS%20-setting.pdf) for the detail documentation and step by step process to set it up.
