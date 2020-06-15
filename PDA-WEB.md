@@ -60,7 +60,7 @@ Configuring Vimeo to the application.
 VIMEO_ACCESS_TOKEN= "" # Your VIMEO access token
 ``` 
 
-We can configure salt-value and iv-value in PDA-WEB/apps/authentication/static/js/custom/encrypt.js and same thing can be copied to PDA-IAM service.
+We can configure salt-value,iv-value and secret-key in PDA-WEB/apps/authentication/static/js/custom/encrypt.js and same thing can be copied to PDA-IAM service.
 
 ## Routing Configuration
 
