@@ -3,7 +3,7 @@
 * Git
 * Docker
 * Docker-compose
-* Maven 3.1.1
+* Maven 3.1.1(or newer) 
 * Keycloak - 4.7.0(Supported by our services)
 
 Keycloak is an Open Source Identity and Access Management for modern Applications and Services. For more information about Keycloak visit the [Keycloak homepage](http://keycloak.org) and [Keycloak blog](http://blog.keycloak.org).
@@ -12,51 +12,48 @@ Keycloak Supports PostgreSQL, MySQL, Oracle, mssql and mariadb, Below is an exam
 
 Note:  Use Keycloak - 4.7.0 to be supported by our services, Any recent version can run into some issues in our services.
 
-
-
 ## Running Keycloak Server
-Create keycloak-postgres.yml file and copy paste the below code in the to yaml file.
-```
-version: '3'
-volumes:
-  postgres_data:
-      driver: local
- 
-services:
-  postgres:
-      image: postgres
-      volumes:
-        - postgres_data:/var/lib/postgresql/data
-      environment:
-        POSTGRES_DB: keycloak
-        POSTGRES_USER: keycloak
-        POSTGRES_PASSWORD: password
-  keycloak:
-      image: quay.io/keycloak/keycloak:8.0.0
-      environment:
-        DB_VENDOR: POSTGRES
-        DB_ADDR: postgres
-        DB_DATABASE: keycloak
-        DB_USER: keycloak
-        DB_SCHEMA: public
-        DB_PASSWORD: password
-        KEYCLOAK_USER: admin
-        KEYCLOAK_PASSWORD: Pa55w0rd
-        # Uncomment the line below if you want to specify JDBC parameters. The parameter below is just an example, and it shouldn't be used in production without knowledge. It is highly recommended that you read the PostgreSQL JDBC driver documentation in order to use it.
-        #JDBC_PARAMS: "ssl=true"
-      ports:
-        - 8080:8080
-      depends_on:
-        - postgres
-```
-Run the keycloak using docker compose.
-```
-docker-compose -f keycloak-postgres.yml up
-```
-To run the application background.
-```
-docker-compose -f keycloak-postgres.yml up -d
-```
+First clone the Keycloak repository:
+    
+    git clone https://github.com/keycloak/keycloak.git
+    git checkout tags/4.7.0 -b <branch_name>
+    cd keycloak
+    
+To build Keycloak run:
+
+    mvn install
+    
+This will build all modules and run the testsuite. 
+
+To build the distribution run:
+
+    mvn install -Pdistribution
+    
+Once completed you will find distribution archives in `distribution`.
+
+To build only the server run:
+
+    mvn -Pdistribution -pl distribution/server-dist -am -Dmaven.test.skip clean install
+
+
+Starting Keycloak
+-----------------
+
+To start Keycloak during development first build as specified above, then run:
+
+    mvn -f testsuite/utils/pom.xml exec:java -Pkeycloak-server 
+
+When running testsuite, by default an account with username `admin` and password `admin` will be created within the master realm at start.
+
+To start Keycloak from the server distribution first build the distribution it as specified above, then run:
+
+    tar xfz distribution/server-dist/target/keycloak-<VERSION>.tar.gz
+    cd keycloak-<VERSION>
+    bin/standalone.sh
+
 Open http://localhost:8080/auth and login as user 'admin' with password 'Pa55w0rd'.
+
+To stop the server press `Ctrl + C`.
+
 
 To run keycloak with other databases like MySQL, Oracle, mssql and mariadb check [here](https://github.com/keycloak/keycloak-containers/tree/master/docker-compose-examples) and check the [Keycloak documentation](https://www.keycloak.org/documentation.html) for more information.
