@@ -122,7 +122,7 @@ java -jar build/libs/<name of  the  jar file>
 ```
 We need to run the below query set up cronjob
 ```
-insert into cronlogsdao values (1,true,'2019-01-01T01:00:00.000','Member Attestation Cron','2019-01-01T01:00',0,0,0);
+insert into cronlogsdao (id,success,endofcron,nameofcron,startofcron,successrecords,totalrecords,failedrecords) values (1,true,'2019-01-01T01:00:00.000','Member Attestation Cron','2019-01-01T01:00',0,0,0);
 
 ```
 Now we can check the application on the localhost and the port 9092 defined in application.properties file and can access Swagger API document
