@@ -61,8 +61,37 @@ VIMEO_ACCESS_TOKEN= "" # Your VIMEO access token
 ``` 
 
 We can configure salt-value and iv-value in PDA-WEB/apps/authentication/static/js/custom/encrypt.js and same thing can be copied to PDA-IAM service.
+
+## Routing Configuration
+
+We can use Nginx to configure routing to all the services and even we can use API Gateway like Kong and other similar services to configure the routing.
+
+Edit /etc/nginx/sites-enabled/default file and place the below configuration to the file and restart the Nginx service.
+```
+location /auth/ {
+        #Keycloak endpoint
+        proxy_pass http://127.0.0.1:8080/auth/;
+}
+
+location /session/ {
+        #PDA-SERVICE service endpoint
+        proxy_pass http://127.0.0.1:9091/api/v2/session/;
+}
+
+location /user/ {
+        #PDA-IAM service endpoint
+        proxy_pass http://127.0.0.1:9090/api/v2/user/;
+}
+
+location /entity/ {
+        #PDA-ENTITY service endpoint
+        proxy_pass http://127.0.0.1:9092/api/v1/entity/;
+}
+```
  
 Now let us collect all the static files to the STATIC_ROOT folder by running the following command.
+**Note:**No need to run any Database migrations as we are using other services to create the necessary database tables required for the application
+
 ```
 python3 manage.py collectstatic
 ```
@@ -74,6 +103,7 @@ python3 manage.py runserver
 Check the application http://localhos:8000 on the browser to check the application is up and running.
 
 Note: No need to run any migration, as we have already created the necessary tables required for the PDA-Web in PDA-SESSION and PDA-ENTITY Installation.
+
 
  
 
