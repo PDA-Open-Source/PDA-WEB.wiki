@@ -11,7 +11,7 @@
 
 A step by step process to set up PDA-MOBILE, Get the application from the git repository.
 ```
-git clone https://github.com/Socion-PDA/PDA-MOBILE.git
+git clone https://github.com/PDA-Open-Source/PDA-MOBILE.git
 cd PDA-MOBILE
 ``` 
 Install all the packages required to run the application using yarn.
