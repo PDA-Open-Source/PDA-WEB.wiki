@@ -56,4 +56,4 @@ Open http://localhost:8080/auth and login as user 'admin' with password 'Pa55w0r
 To stop the server press `Ctrl + C`.
 
 
-To run keycloak with other databases like MySQL, Oracle, mssql and mariadb check [here](https://github.com/keycloak/keycloak-containers/tree/master/docker-compose-examples) and check the [Keycloak documentation](https://www.keycloak.org/documentation.html) for more information.
+To run keycloak with other databases like MySQL, Oracle, mssql and mariadb check [here](https://github.com/keycloak/keycloak-containers/tree/master/docker-compose-examples) and check the [Keycloak documentation](https://www.keycloak.org/documentation.html) [Github](https://github.com/keycloak/keycloak/tree/4.7.0.Final)for more information.
