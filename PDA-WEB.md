@@ -124,8 +124,9 @@ Check the application http://localhos:8000 on the browser to check the applicati
 
 First, Let's create keycloak access token using rest-client
 
-URL:{KEYCLOAK BASE URL}/realms/master/protocol/openid-connect/token
-METHOD:POST
+REQUEST URI:{KEYCLOAK BASE URL}/realms/master/protocol/openid-connect/token
+REQUEST METHOD:POST
+BODY:
 ```
 FORM-DATA:
          grant_type:password
