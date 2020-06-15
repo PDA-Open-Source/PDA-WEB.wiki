@@ -4,6 +4,8 @@
 * Yarn 
 * react-native-cli
 * Gradle-5.1.1 (or newer)
+* cocoapods
+
 
 ## Installation
 
@@ -16,6 +18,11 @@ Install all the packages required to run the application using yarn.
 ``` 	
 yarn install-all
 ``` 
+for IOS
+```
+cd ios
+pod install
+```
 ## Initial Setup
 Modify PDA-MOBILE-master/src/util/AesUtil.js to update encryption values
 ```
@@ -74,8 +81,9 @@ Invoke ```yarn android:trainer:release``` command
 
 ## IOS - build
 
-1. Run this on terminal from root folder "bash ./GenerateIosBuild"
-2. Open xCode
-3. From AppDelegate.m replace "jsCodeLocation = [[RCTBundleURLProvider sharedSettings] jsBundleURLForBundleRoot:@"index" fallbackResource:nil];" line to "jsCodeLocation = [[NSBundle mainBundle] URLForResource:@"main" withExtension:@"js bundle"];"
-4. Change schema into Generic IOS Device
-5. Click Product -> Archive
+open project in Xcode and then open PDA-MOBILE.xcworkspace and build project using ```cmd+b```
+
+Select a scheme to build a trainer or a participant Application.
+
+ 
+
