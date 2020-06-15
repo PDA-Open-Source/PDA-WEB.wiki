@@ -60,6 +60,8 @@ Configuring Vimeo to the application.
 VIMEO_ACCESS_TOKEN= "" # Your VIMEO access token
 ``` 
 
+We can configure salt-value and iv-value in PDA-WEB/apps/authentication/static/js/custom/encrypt.js and same thing can be copied to PDA-IAM service.
+ 
 Now let us collect all the static files to the STATIC_ROOT folder by running the following command.
 ```
 python3 manage.py collectstatic
