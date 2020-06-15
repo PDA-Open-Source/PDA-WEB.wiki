@@ -16,7 +16,7 @@ Copy the below list of configuration and add it to application.properties file, 
 server.port = 9091
 
 #neo4j Configuration Same registry Configuration
-server.nginx.name=http://domainname
+server.nginx.name=http://domainname # pda-web Endpoint
 spring.data.neo4j.username=neo4j
 spring.data.neo4j.password=neo4j
 spring.data.neo4j.port=7687
