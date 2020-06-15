@@ -120,5 +120,10 @@ docker compose up -d
 gradle clean build
 java -jar build/libs/<name of  the  jar file> 
 ```
+We need to run the below query set up cronjob
+```
+insert into cronlogsdao values (1,true,'2019-01-01T01:00:00.000','Member Attestation Cron','2019-01-01T01:00',0,0,0);
+
+```
 Now we can check the application on the localhost and the port 9092 defined in application.properties file and can access Swagger API document
 at http://localhost:9091/swagger-ui.html
