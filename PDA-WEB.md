@@ -87,6 +87,14 @@ location /entity/ {
         #PDA-ENTITY service endpoint
         proxy_pass http://127.0.0.1:9092/api/v1/entity/;
 }
+
+location /attestations/ {
+        proxy_pass http://127.0.0.1:9092/api/v1/attestations/;
+}
+
+location /template/ {
+        proxy_pass http://127.0.0.1:9092/api/v1/template/;
+}
 ```
  
 Now let us collect all the static files to the STATIC_ROOT folder by running the following command.
