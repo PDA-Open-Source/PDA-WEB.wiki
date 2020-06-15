@@ -111,7 +111,55 @@ python3 manage.py runserver
 ```
 Check the application http://localhos:8000 on the browser to check the application is up and running.
 
-Note: No need to run any migration, as we have already created the necessary tables required for the PDA-Web in PDA-SESSION and PDA-ENTITY Installation.
+
+**creating super admin in the application**
+* Register a new user to the system.
+* Go to keycloak dashboard
+* Click on the user Tab.
+* Select A user for which you want to give SUPER-ADMIN access.
+* Go to role mappings tab inside the user tab.
+* Select admin from available roles tab and press Add selected button below.
+
+**Adding Coutry code to registry** 
+
+First, Let's create keycloak access token using rest-client
+
+URL:{KEYCLOAK BASE URL}/realms/master/protocol/openid-connect/token
+METHOD:POST
+```
+FORM-DATA:
+         grant_type:password
+         username:{}
+         client_id:{}
+         client_secret:{}
+         password:{}
+```
+REQUEST URI:{RegistryBASEURL}/add
+
+REQUEST METHOD:POST
+
+HEADERS:
+Content-Type:application/json
+x-authenticated-user-token:{keycloak_access_token}
+
+BODY:
+```
+{
+   "id": "open-saber.registry.create",
+   "ver": "1.0",
+   "ets": 1574408022522,
+   "params": null,
+   "request": {
+       "CountryCode":{
+           "country": "INDIA",
+           "code": "+91",
+           "phoneNumberSizeMax": 10,
+           "phoneNumberSizeMin": 10,
+           "phoneNumberLength": 10
+       }
+   }
+}
+```
 
 
  
