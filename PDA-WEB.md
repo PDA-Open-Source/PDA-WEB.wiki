@@ -90,6 +90,7 @@ location /entity/ {
 ```
  
 Now let us collect all the static files to the STATIC_ROOT folder by running the following command.
+
 **Note:** No need to run any Database migrations as we are using other services to create the necessary database tables required for the application
 
 ```
