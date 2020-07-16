@@ -16,8 +16,9 @@ Note:  Use Keycloak - 4.7.0 to be supported by our services, Any recent version 
 First clone the Keycloak repository:
     
     git clone https://github.com/keycloak/keycloak.git
-    git checkout tags/4.7.0 -b <branch_name>
     cd keycloak
+    git checkout tags/4.7.0 -b <branch_name>
+    
     
 To build Keycloak run:
 
