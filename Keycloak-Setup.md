@@ -52,7 +52,7 @@ To start Keycloak from the server distribution first build the distribution it a
     cd keycloak-<VERSION>
     bin/standalone.sh
 
-Open http://localhost:8080/auth and login as user 'admin' with password 'Pa55w0rd'.
+Open http://localhost:8080/auth and login as user 'admin' with password 'admin'.
 
 To stop the server press `Ctrl + C`.
 
