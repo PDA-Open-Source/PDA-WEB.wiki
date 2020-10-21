@@ -66,7 +66,7 @@ We can configure salt-value,iv-value and secret-key in PDA-WEB/apps/authenticati
 
 We can use Nginx to configure routing to all the services and even we can use API Gateway like Kong and other similar services to configure the routing.
 
-Edit /etc/nginx/sites-enabled/default file and place the below configuration to the file and restart the Nginx service.
+Edit /etc/nginx/sites-enabled/default file and place the below configuration to the file and restart Nginx service.
 ```
 location /auth/ {
         #Keycloak endpoint
