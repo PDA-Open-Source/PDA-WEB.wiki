@@ -11,7 +11,7 @@ git clone https://github.com/PDA-Open-Source/PDA-SESSION.git
 cd PDA-SESSION
 ``` 
 ## Configuration
-Copy the below list of configuration and add it to the application.properties file, insert the values with proper configuration details.
+Copy the below list of configuration and add them to the application.properties file, insert the values with proper configuration details.
 ```
 server.port = 9091
 
