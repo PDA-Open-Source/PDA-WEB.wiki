@@ -11,12 +11,12 @@ git clone https://github.com/PDA-Open-Source/PDA-SESSION.git
 cd PDA-SESSION
 ``` 
 ## Configuration
-Copy the below list of configuration and add it to application.properties file, insert the values with proper configuration details.
+Copy the below list of configuration and add it to the application.properties file, insert the values with proper configuration details.
 ```
 server.port = 9091
 
 #neo4j Configuration Same registry Configuration
-server.nginx.name=http://domainname # pda-web Endpoint
+server.nginx.name=http://domainname #pda-web Endpoint
 spring.data.neo4j.username=neo4j
 spring.data.neo4j.password=neo4j
 spring.data.neo4j.port=7687
