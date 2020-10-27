@@ -6,10 +6,10 @@
 A step by step process to get a development environment up and running.
 
 Get the application from the git repository.
-``` 
+```
 git clone https://github.com/PDA-Open-Source/PDA-SESSION.git
 cd PDA-SESSION
-``` 
+```
 ## Configuration
 Copy the below list of configuration and add them to the application.properties file, insert the values with proper configuration details.
 ```
@@ -38,7 +38,7 @@ getGenerateAttestationUrl=http://localhost:9092/api/v1/entity/
 
 #keycloak Configuration
 keycloak.principal-attribute=preferred_username
-keycloak.auth-server-url=http://loachost:8080/auth/ #Keycloak URL
+keycloak.auth-server-url=http://localhost:8080/auth/ #Keycloak URL
 keycloak.realm=master
 keycloak-client-id=admin-cli
 keycloak.credentials.secret= #keycloak client secret key
@@ -99,7 +99,7 @@ port=587
 cron-email-path=PDA-SESSION/src/main/resources/templates/CronEmail.html
 cron-email-subject=MemberAttestation-CRON
 
-#Logging 
+#Logging
 log.location=/home/logs/session
 management.endpoints.web.exposure.include=prometheus
 session-qr-code-path=PDA-SESSION/src/main/resources/templates/
@@ -111,14 +111,14 @@ session-end-minutes=240
 ## Starting Service
 After adding the necessary configuration now let us run the service.
 ### Using Docker
-``` 
+```
 docker build -t <servicename>:<versionname> . #update version in docker-compose file
 docker compose up -d
 ```
 ### Using jar file
 ```
 gradle clean build
-java -jar build/libs/<name of  the  jar file> 
+java -jar build/libs/<name of  the  jar file>
 ```
 We need to run the below query set up cronjob
 ```

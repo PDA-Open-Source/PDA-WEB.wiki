@@ -6,18 +6,18 @@
 * PostgreSQL
 ## Installation
 **Note:** Before installing the PDA-WEB application, we need to make PDA-IAM, PDA-ENTITY, PDA-IAM services up and run which would create the necessary Databases required for PDA-WEB.
- 
+
 A step by step process to set up PDA- WebApp, Get the application from the git repository.
 ```
 git clone https://github.com/PDA-Open-Source/PDA-WEB.git
-``` 
+```
 Create a virtual environment using virtualenv and activate the environment.
 ``` 	
 virtualenv env
 source env/bin/activate
-``` 
+```
 Installing the necessary packages required for the project.
-``` 
+```
 cd PDA-WEB
 pip3 install -r requirements.txt
 ```
@@ -36,29 +36,29 @@ DB_USER="" # The Username of the Entity Database
 DB_PASSWORD="" # The Password of the Entity Database
 DB_HOST="" # The Host of the Entity Database
 DB_PORT="" # The Post of the Entity Database
-``` 
+```
 
 Configuring the PDA Session Database to the current application.
-``` 
+```
 SESSION_DB_NAME="" # The Name of the Session Database
 SESSION_DB_USER="" # The Username of the Session Database
 SESSION_DB_PASSWORD="" # The Password of the Session Database
 SESSION_DB_HOST="" # The Host of the Session Database
 SESSION_DB_PORT="" # The Port of the Session Database
-``` 
+```
 
 Configuring AWS S3 service to the application.
-``` 
+```
 AWS_ACCESS_KEY_ID="" # Your AWS access key ID
 AWS_SECRET_ACCESS_KEY="" # Your AWS secret access key
 AWS_STORAGE_BUCKET_NAME="" # Your AWS storage bucket name
 AWS_REGION_NAME="" # Your AWS region name
-``` 
+```
 
 Configuring Vimeo to the application.
-``` 
+```
 VIMEO_ACCESS_TOKEN= "" # Your VIMEO access token
-``` 
+```
 
 We can configure salt-value,iv-value and secret-key in PDA-WEB/apps/authentication/static/js/custom/encrypt.js and same thing can be copied to PDA-IAM service.
 
@@ -96,7 +96,7 @@ location /template/ {
         proxy_pass http://127.0.0.1:9092/api/v1/template/;
 }
 ```
- 
+
 Now let us collect all the static files to the STATIC_ROOT folder by running the following command.
 
 **Note:** No need to run any Database migrations as we are using other services to create the necessary database tables required for the application
@@ -109,7 +109,7 @@ Let us run the application using runserver command on the required port.
 ```
 python3 manage.py runserver
 ```
-Check the application http://localhos:8000 on the browser to check the application is up and running.
+Check the application http://localhost:9000 on the browser to check the application is up and running.
 
 
 **creating super admin in the application**
@@ -120,7 +120,7 @@ Check the application http://localhos:8000 on the browser to check the applicati
 * Go to role mappings tab inside the user tab.
 * Select admin from available roles tab and press Add selected button below.
 
-**Adding Coutry code to registry** 
+**Adding Coutry code to registry**
 
 First, Let's create keycloak access token using rest-client
 
@@ -161,7 +161,3 @@ BODY:
    }
 }
 ```
-
-
- 
-

@@ -2,16 +2,16 @@
 * Java - 8+
 * Git
 * Gradle -6.4.1
-* Maven 3.1.1(or newer) 
+* Maven 3.1.1(or newer)
 
 ## Installation
 A step by step process to get a development environment up and running.
 
 Get the application from the git repository.
-``` 
+```
 git clone https://github.com/PDA-Open-Source/PDA-ENTITY.git
 cd PDA-ENTITY
-``` 
+```
 ## Configuration
 Copy the below list of configuration and add it to application.properties file, insert the values with proper configuration details.
 ```
@@ -27,7 +27,7 @@ aws-region=""
 aws-qrcode=qr-code/
 
 
-#Encryption Values 
+#Encryption Values
 salt-value=3FF2EC019C627B945225DEBAD71A01B6985FE84C95A70EB132882F88C0A59A55 #In case to change the value refer PDA-WEB wiki
 iv-value=F27D5C9927726BCEFE7510B1BDD3D137 #In case to change the value refer PDA-WEB wiki
 secret-key=the quick brown fox jumps over the lazy dog #In case to change the value refer PDA-WEB wiki
@@ -58,7 +58,7 @@ spring.servlet.multipart.max-request-size=550MB
 spring.main.allow-bean-definition-overriding=true
 
 #Log Module
-log.location= 
+log.location=
 org.springframework.boot.logging.LoggingSystem=none
 management.endpoints.web.exposure.include=prometheus
 org.springframework.boot.logging.LoggingSystem=none
@@ -70,7 +70,7 @@ profile-front-template-path=PDA-ENTITY/src/main/resources/templates/ProfileFront
 
 registry-base-url=http://localhost:8090/ #Registry base URL
 keycloak.principal-attribute=preferred_username
-keycloak.auth-server-url=http://loachost:8080/auth/ #Keycloak URL
+keycloak.auth-server-url=http://localhost:8080/auth/ #Keycloak URL
 keycloak.realm=master
 keycloak-client-id=admin-cli
 keycloak.credentials.secret= #keycloak client secret key
@@ -85,14 +85,14 @@ keycloak.bearer-only = true
 ## Starting Service
 After adding the necessary configuration now let us run the service.
 ### Using Docker
-``` 
+```
 docker build -t <servicename>:<versionname> . #update version in docker-compose file
 docker compose up -d
-``` 
+```
 ### Using jar file
-``` 
+```
 gradle clean build -x test
-java -jar build/libs/<name of  the  jar file> 
-``` 
+java -jar build/libs/<name of  the  jar file>
+```
 Now we can check the application on the localhost and the port 9092 defined in application.properties file can even access Swagger API document
 at http://localhost:9092/swagger-ui.html

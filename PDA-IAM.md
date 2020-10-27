@@ -2,7 +2,7 @@
 * Java - 8+
 * Git
 * Gradle -6.4.1
-* Maven 3.1.1(or newer) 
+* Maven 3.1.1(or newer)
 
 ## Installation
 A step by step process to get a development environment up and running.
@@ -18,7 +18,7 @@ Copy the below list of configuration and add it to application.properties file i
 ```
 #Keycloak Configuration
 keycloak.principal-attribute=preferred_username
-keycloak.auth-server-url=http://loachost:8080/auth/ #Keycloak URL
+keycloak.auth-server-url=http://localhost:8080/auth/ #Keycloak URL
 keycloak.realm=master
 keycloak-client-id=admin-cli
 keycloak.credentials.secret= #keycloak client secret key
@@ -69,7 +69,7 @@ port=587
 sourcemailid=""
 sourceemailpassword=""
 
-#Reset password configuration 
+#Reset password configuration
 subject-reset-pwd=confirmation for reset password
 email-content-reset-pwd=you successfully change your password please login with new password
 
@@ -118,11 +118,11 @@ After adding the necessary configuration now let us run the service.
 ```
 docker build -t <servicename>:<versionname> . #update version in docker-compose file
 docker compose up -d
-``` 
+```
 ### Using jar file
-``` 
+```
 gradle clean build
-java -jar build/libs/<name of  the  jar file> 
+java -jar build/libs/<name of  the  jar file>
 ```
 Now we can check the application on the localhost and the port 9090 defined in application.properties file can access Swagger API document
 at http://localhost:9090/swagger-ui.html
