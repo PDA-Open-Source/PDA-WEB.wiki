@@ -1,8 +1,5 @@
 
 ![Architecture Diagram Image](https://github.com/Socion-Open-Source/PDA-WEB/blob/master/apps/program/static/images/architecture_diagram_v1.png)
-**API Gateway** : An API Gateway is a middleware layer that sits between API-based applications and computing clients in order to orchestrate common functionality and scalable, distributed architectures.
-
-We have used kong as an api gateway for routing to the necessary  services based on the http url.
 
 **Keycloak** : It is an identity and access management, here we have used keycloak authentication and to authorize the user and we have used mysql as a datastore, keycloak supports many other databases as a datastore such as PostgreSQL Oracle, mssql and mariadb.
 
@@ -16,11 +13,6 @@ We have used kong as an api gateway for routing to the necessary  services based
 
 
 **Session**: Microservice that ensures the management of Session, Notification, Attendance and it uses Postgres DB to store data.
-
-
-**Analytics**: We have used Cleaver tap and Apache superset to run analytics on user telemetry data.
-
-**Observability**: used ELK stack for search, process and visualize the data , prometheus for monitoring the application and visualizing the application and graphana one more monitoring and visualization tool for the observability
 
 
 **Other Services** : We have used AWS s3 for file storage like user profile pictures and attestations Vimeo service for embedding the video player into the application and AWS SNS for sending a notification refer 
