@@ -1,4 +1,4 @@
-![Socion](https://github.com/Socion-Open-Source/PDA-WEB/blob/master/apps/program/static/images/git_logo.png)
+
 ## Background
 Capacity building is an essential component in most societal development initiatives. While target personas might differ across sectors, it is often about developing and strengthening human capital within the communities we serve, so that they can learn, lead, and leverage resources to resolve complex and dynamic local challenges.
 
