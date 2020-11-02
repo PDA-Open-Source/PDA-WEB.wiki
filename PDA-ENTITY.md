@@ -94,5 +94,5 @@ docker compose up -d
 gradle clean build -x test
 java -jar build/libs/<name of  the  jar file>
 ```
-Now we can check the application on the localhost and the port 9092 defined in application.properties file can even access Swagger API document
-at http://localhost:9092/swagger-ui.html
+Now we can check the application on the localhost and the port 9092 defined in the application.properties file can even access Swagger API document
+at http://localhost:9092/swagger-ui.html and the necessary database tables are created once the application is up and running.
