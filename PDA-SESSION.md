@@ -126,4 +126,4 @@ insert into cronlogsdao (id,success,endofcron,nameofcron,startofcron,successreco
 
 ```
 Now we can check the application on the localhost and the port 9092 defined in application.properties file and can access Swagger API document
-at http://localhost:9091/swagger-ui.html
+at http://localhost:9091/swagger-ui.html and the necessary database tables are created once the application is up and running.
