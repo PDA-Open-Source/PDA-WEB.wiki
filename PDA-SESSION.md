@@ -125,7 +125,7 @@ docker compose up -d
 gradle clean build
 java -jar build/libs/<name of  the  jar file>
 ```
-We need to run the below query set up cronjob
+We need to run the below query set up cronjob and cronjob is set to 30 min right now which can be modified to any interval in src/main/java/com/pda/session/scheduler/MemberAttestationScheduler.java
 ```
 insert into cronlogsdao (id,success,endofcron,nameofcron,startofcron,successrecords,totalrecords,failedrecords) values (1,true,'2019-01-01T01:00:00.000','Member Attestation Cron','2019-01-01T01:00',0,0,0);
 
