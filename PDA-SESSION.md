@@ -3,6 +3,7 @@
 * Git
 * Gradle-5.1.1 (or newer)
 ## Installation
+**Note:** Before installing the application, we need to create 2 AWS buckets one private and one public.
 A step by step process to get a development environment up and running.
 
 Get the application from the git repository.
@@ -70,6 +71,10 @@ aws-s3-url=""
 aws-region=""
 aws-qrcode=qr-code/
 aws-s3-session-qr-folder-name=session-qr
+#name of the private bucket
+aws-s3-bucket-name-private=""
+#url of the private bucket
+aws-s3-url-private=""
 
 # Threshold after which files are written to disk.
 spring.servlet.multipart.enabled=true

@@ -5,6 +5,7 @@
 * Maven 3.1.1(or newer)
 
 ## Installation
+**Note:** Before installing the application, we need to create 2 AWS buckets one private and one public.
 A step by step process to get a development environment up and running.
 
 Get the application from the git repository.
@@ -23,6 +24,10 @@ aws-accesskey=""
 aws-secretkey=""
 aws-s3-bucket-name=""
 aws-s3-url=""
+#name of the private bucket
+aws-s3-bucket-name-private=""
+#url of the private bucket
+aws-s3-url-private=""
 aws-region=""
 aws-qrcode=qr-code/
 

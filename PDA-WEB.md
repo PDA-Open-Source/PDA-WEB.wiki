@@ -5,7 +5,7 @@
 * virtualenv
 * PostgreSQL
 ## Installation
-**Note:** Before installing the PDA-WEB application, we need to make PDA-IAM, PDA-ENTITY, PDA-IAM services up and run which would create the necessary Databases required for PDA-WEB.
+**Note:** Before installing the PDA-WEB application, we need to make PDA-IAM, PDA-ENTITY, PDA-IAM services up and run which would create the necessary Databases required for PDA-WEB. Create 2 AWS buckets one private and one public.
 
 A step by step process to set up PDA- WebApp, Get the application from the git repository.
 ```
@@ -51,8 +51,10 @@ Configuring AWS S3 service to the application.
 ```
 AWS_ACCESS_KEY_ID="" # Your AWS access key ID
 AWS_SECRET_ACCESS_KEY="" # Your AWS secret access key
-AWS_STORAGE_BUCKET_NAME="" # Your AWS storage bucket name
+AWS_STORAGE_BUCKET_NAME="" # Your AWS storage public bucket name
 AWS_REGION_NAME="" # Your AWS region name
+aws_s3_bucket_name_private=""  # Your AWS storage private bucket name
+aws_s3_url_private=""    # Your AWS storage private bucket url
 ```
 
 Configuring Vimeo to the application.
