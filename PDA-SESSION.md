@@ -51,9 +51,9 @@ keycloak.resource=account
 keycloak.bearer-only = true
 
 #encrypt/decrypt values
-salt-value=3FF2EC019C627B945225DEBAD71A01B6985FE84C95A70EB132882F88C0A59A55 #In case to change the value refer PDA-WEB wiki
-iv-value=F27D5C9927726BCEFE7510B1BDD3D137 #In case to change the value refer PDA-WEB wiki
-secret-key=the quick brown fox jumps over the lazy dog #In case to change the value refer PDA-WEB wiki
+salt-value= #In case to change the value refer PDA-WEB wiki
+iv-value= #In case to change the value refer PDA-WEB wiki
+secret-key=t #In case to change the value refer PDA-WEB wiki
 key-size=128
 iteration-count=1000
 spring.jpa.show-sql=true

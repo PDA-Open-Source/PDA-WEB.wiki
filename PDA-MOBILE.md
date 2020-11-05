@@ -1,7 +1,7 @@
 ## Prerequisites
 * React Native
 * Git
-* Yarn 
+* Yarn
 * react-native-cli
 * Gradle-5.1.1 (or newer)
 * cocoapods
@@ -13,11 +13,11 @@ A step by step process to set up PDA-MOBILE, Get the application from the git re
 ```
 git clone https://github.com/PDA-Open-Source/PDA-MOBILE.git
 cd PDA-MOBILE
-``` 
+```
 Install all the packages required to run the application using yarn.
 ``` 	
 yarn install-all
-``` 
+```
 for IOS
 ```
 cd ios
@@ -26,9 +26,9 @@ pod install
 ## Initial Setup
 Modify PDA-MOBILE-master/src/util/AesUtil.js to update encryption values
 ```
-let iv="F27D5C9927726BCEFE7510B1BDD3D137" //In case to change the value refer PDA-WEB wiki
-let salt="3FF2EC019C627B945225DEBAD71A01B6985FE84C95A70EB132882F88C0A59A55" //In case to change the value refer PDA-WEB wiki
-let passPhrase="the quick brown fox jumps over the lazy dog" //In case to change the value refer PDA-WEB wiki
+let iv="" //In case to change the value refer PDA-WEB wiki
+let salt="" //In case to change the value refer PDA-WEB wiki
+let passPhrase="" //In case to change the value refer PDA-WEB wiki
 To run the package server using yarn
 ```
 
@@ -39,7 +39,7 @@ yarn start
 ## Configuration
 Routing related configuration and Base URL configuration is initialized in ``src/utils/httpClient/Url.js``
 
-## Run on Android 
+## Run on Android
 Open the emulator and run the project from the android studio.
 
 
@@ -63,9 +63,9 @@ Open the emulator and run the project from the android studio.
 ## Android - Generate Signed APK
 Update the gradle.properties in the android folder
 ```
-MYAPP_RELEASE_STORE_FILE= 
-MYAPP_RELEASE_KEY_ALIAS= 
-MYAPP_RELEASE_STORE_PASSWORD= 
+MYAPP_RELEASE_STORE_FILE=
+MYAPP_RELEASE_KEY_ALIAS=
+MYAPP_RELEASE_STORE_PASSWORD=
 MYAPP_RELEASE_KEY_PASSWORD=
 
 ```
@@ -84,6 +84,3 @@ Invoke ```yarn android:trainer:release``` command
 open project in Xcode and then open PDA-MOBILE.xcworkspace and build project using ```cmd+b```
 
 Select a scheme to build a trainer or a participant Application.
-
- 
-
